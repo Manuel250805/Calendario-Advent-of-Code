@@ -8,7 +8,7 @@
 
 ---
 
-## 🏗️ Estructura del proyecto
+## Estructura del proyecto
 
 ```text
 CalendarioAdviento/
@@ -26,7 +26,7 @@ CalendarioAdviento/
         └── constantes/            textos y valores fijos
 ```
 
-## 🚀 Cómo ejecutarlo
+## Cómo ejecutarlo
 
 **Requisitos:** JDK 21 o superior y Maven 3.9+ (o un IDE con Maven integrado).
 
