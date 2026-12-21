@@ -42,12 +42,12 @@ java -cp target/classes adviento.dia12.Main
 java -cp target/classes adviento.dia1.Main mi_input.txt
 ```
 
-> 💡 En VS Code o IntelliJ basta con abrir la carpeta y pulsar **Run** sobre el `Main.java` del día.
+> En VS Code o IntelliJ basta con abrir la carpeta y pulsar **Run** sobre el `Main.java` del día.
 > Hay que ejecutar siempre desde la raíz, porque cada día lee `diaN/input.txt`.
 
 ---
 
-## 🛠️ Tecnologías y conceptos
+## Tecnologías y conceptos
 
 ![Java](https://img.shields.io/badge/-Java%2021-ED8B00?logo=openjdk&logoColor=white&style=flat-square)
 ![Maven](https://img.shields.io/badge/-Maven-C71A36?logo=apachemaven&logoColor=white&style=flat-square)
